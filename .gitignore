@@ -1,0 +1,8 @@
+
+# Intellij
+.idea/
+*.iml
+out/
+
+# Kompilerat
+*.class
