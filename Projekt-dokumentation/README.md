@@ -1,4 +1,4 @@
-# Project Gym Plan
+# Project Gym 
 
 ## Vad gör programmet?
 Programmet hanterar olika medlemskap, visar vad som ingår i dem och kontrollerar att antal pass inte kan bli negativt. Varje medlemskap har sin egna medlem med namn.
@@ -36,8 +36,7 @@ att fungera som en mall för vad subklasserna ska innehålla.
 Projektet kommer innehålla 2-3 subklasser som kommer ärva konstruktor och metoder från superklassen.
 Bas, premium och student.
 
-
-## .gitignore
+-## .gitignore
 .idea/ *.iml 
 out/
 Dessa filer ska inte med. Out kommer skapas när du kör programmet för första gången.
@@ -46,17 +45,13 @@ När man kör koden så kompileras koden av Javac i JDK från källkod till byte
 Sedan översätter JVM (Java virtual Machine) .class filerna från nytecode till maskinkod.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Kodförklaring/kodförståelse//Nedbrytning
+**Vanlig Class vs Abstract class**
+Man använder abstract class när man endast vill ha det som en mall
+som subklasserna utgår från. Tillexempel är både Bas och Premium 
+samma sak som en Medlemskap darför skapar man Medlemskap med en konstruktor
+i konstruktor finns gemensamma egenskaper (variablar) som både Bas och Premium sedan ärver.
+Dessutom så skapar man abstrakta metoder som sätter krav på att subklassernna ska ha en
+egen variant utav. Mycket av detta hade man kunnat göra med en vanlig klass också men abtract class låter dig inte skapa ny objekt från den, utan det går endast att skapa nya object från subklasserna.
+Polymorfism = många former
+I det här fallet betyder det att Medlemskap kan anta flera olika former, Bas, preimium osv.
