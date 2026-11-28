@@ -4,7 +4,7 @@ public abstract class Medlemskap {
         private final String namn;
         private int antalPass;
         private static int antalMedlemskap = 0;
-
+        //Konstruktor med parametrar som tar emot argument från värden man skriver i objekt
         public Medlemskap (String namn, int antalPass) {
             this.namn = namn;
             this.antalPass = antalPass;
@@ -14,4 +14,15 @@ public abstract class Medlemskap {
         // Abstrakt metod som tvingar varje subclass att skriva sin egen version av visa()
         public abstract void visa ();
 
+        public String getNamn (){
+            return namn;
+        }
+
+        public int getAntalPass () {
+            return antalPass;
+        }
+
+        public int getAntalMedlemskap () {
+            return antalMedlemskap;
+        }
 }

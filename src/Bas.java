@@ -6,9 +6,6 @@ public class Bas extends Medlemskap {
 
     @Override
     public void visa() {
-        System.out.println("Koden kompilerar");
+        System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + "Antal medlemmar i Gymmet: " + getAntalMedlemskap());
     }
 }
-
-
-
