@@ -4,7 +4,7 @@
 Programmet hanterar olika medlemskap, visar vad som ingår i dem och kontrollerar att antal pass inte kan bli negativt. Varje medlemskap har sin egna medlem med namn.
 De kommer finnas 3 medlemskapstyper bas premium och senare student.
 Superklassen kommer ha en räknare som håller koll på antalet medlemmar med static.
-Träna kommmer vara en metod som körs med for-loop.
+Trana kommmer vara en metod som körs med for-loop.
 
 ## Hur kommer programmet fungera?
 Main skapar olika medlemskap (Bas,Premium och Student) som objekt.
@@ -36,6 +36,7 @@ att fungera som en mall för vad subklasserna ska innehålla.
 Projektet kommer innehålla 2-3 subklasser som kommer ärva konstruktor och metoder från superklassen.
 Bas, premium och student.
 
+## .gitignore
 -## .gitignore
 .idea/ *.iml 
 out/
@@ -55,3 +56,10 @@ Dessutom så skapar man abstrakta metoder som sätter krav på att subklassernna
 egen variant utav. Mycket av detta hade man kunnat göra med en vanlig klass också men abtract class låter dig inte skapa ny objekt från den, utan det går endast att skapa nya object från subklasserna.
 Polymorfism = många former
 I det här fallet betyder det att Medlemskap kan anta flera olika former, Bas, preimium osv.
+
+## Inkapsling
+**Privata fält**
+Betyder att "annan kod inte har direkt tillgång till själva variabeln i minnet".
+Men det går att ändra värdet dock endast på vissa sätt, tillexempel genom att byta värdet i objekten
+eller att använda setters i klassen vilket är en metod att byta namn och dessa kan man erbjuda till andra klasser att anropa och sedan sedan lägga sitt egna värde.
+

@@ -22,7 +22,16 @@ public abstract class Medlemskap {
             return antalPass;
         }
 
-        public int getAntalMedlemskap () {
+        public static int getAntalMedlemskap () {
             return antalMedlemskap;
+        }
+
+        public void trana () {
+            if (antalPass > 0) {
+                antalPass = antalPass - 1;
+                System.out.println(namn + " tränar" + " Har " + antalPass + " pass kvar");
+            } else {
+                System.out.println(antalPass + " pass kvar, " + "Inga fler pass skaffa ett liv");
+            }
         }
 }
