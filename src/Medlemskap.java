@@ -14,7 +14,7 @@ public abstract class Medlemskap {
         // Abstrakt metod som tvingar varje subclass att skriva sin egen version av visa()
         public abstract void visa ();
         // Abstract metod som tvingar bas att ha en metod med typ double som returnerar
-        public abstract double getPris();
+        public abstract double getPris ();
 
         public String getNamn (){
             return namn;
@@ -23,6 +23,8 @@ public abstract class Medlemskap {
         public int getAntalPass () {
             return antalPass;
         }
+        //Static-metod tillhör klassen, kan utföra saker oberoende utav objekt.
+        //Läser av och bearbetar static variabel, använder klassens gemensamma data istället från ett objekt.
         //String istället för int, String tar emot siffror, int tar inte emot text.
         public static String getAntalMedlemskap () {
             return "Antal medlemmar: " + antalMedlemskap;

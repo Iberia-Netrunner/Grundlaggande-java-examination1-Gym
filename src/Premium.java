@@ -8,8 +8,7 @@ public class Premium extends Medlemskap{
         System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + "Antal medlemmar i Gymmet: " + getAntalMedlemskap());
     }
     public double getPris() {
-        return 299;
+        return 299.95;
     }
-
 
 }

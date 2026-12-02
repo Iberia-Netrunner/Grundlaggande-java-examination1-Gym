@@ -62,4 +62,4 @@ I det här fallet betyder det att Medlemskap kan anta flera olika former, Bas, p
 Betyder att "annan kod inte har direkt tillgång till själva variabeln i minnet".
 Men det går att ändra värdet dock endast på vissa sätt, tillexempel genom att byta värdet i objekten
 eller att använda setters i klassen vilket är en metod att byta namn och dessa kan man erbjuda till andra klasser att anropa och sedan sedan lägga sitt egna värde.
-
+Inkapsling betyder inte bara att man döljer datan utan det om att också ge dig mer kontroll att sätta upp regler bla med setters (villkor).

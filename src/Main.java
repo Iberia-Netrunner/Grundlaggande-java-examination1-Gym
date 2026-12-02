@@ -9,6 +9,13 @@ public class Main {
         System.out.println(Medlemskap.getAntalMedlemskap());
         System.out.println("Pris Bas: " + b1.getPris() + " kr");
         System.out.println("Pris Premium: " + p1.getPris() + " kr");
-        p1.visa();
+        skrivUt(b1);
+        skrivUt(p1);
     }
+    //Metod som tar typen Medlemskap (objekten) och lagrar i m.
+    //Sedan hittar java rätt version visa i objektet och kör
+    public static void skrivUt (Medlemskap m) {
+        m.visa();
+    }
+
 }
