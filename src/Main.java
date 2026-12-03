@@ -15,6 +15,8 @@ public class Main {
         skrivUt(b1);
         skrivUt(p1);
         skrivUt(s1);
+
+
     }
     //Metod som tar typen Medlemskap (objekten) och lagrar i m.
     //Sedan hittar java rätt version visa i objektet och kör

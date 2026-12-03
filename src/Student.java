@@ -8,8 +8,8 @@ public class Student extends Medlemskap{
     }
     @Override
     //Metod som ger pris värde 299, sedan anropar setter
-    //Ändrar värdet på harRabatt och kör villkor.
-    //Return skickar tillbaka
+    //Ändrar värdet på harRabatt till true och kör villkor.
+    //Return skickar tillbaka pris oavsett om det sker en rabatt eller ej
     public double getPris() {
         double pris = 299;
         setHarRabatt(true);
