@@ -11,6 +11,7 @@ public class Main {
         System.out.println(Medlemskap.getAntalMedlemskap());
         System.out.println("Pris Bas: " + b1.getPris() + " kr");
         System.out.println("Pris Premium: " + p1.getPris() + " kr");
+        System.out.println("Pris Student: " + s1.getPris() + " kr");
         skrivUt(b1);
         skrivUt(p1);
         skrivUt(s1);

@@ -4,6 +4,7 @@ public abstract class Medlemskap {
         private final String namn;
         private int antalPass;
         private static int antalMedlemskap = 0;
+        private boolean harRabatt;
 
         //Konstruktor med parametrar som tar emot argument från värden man skriver i objekt
         public Medlemskap (String namn, int antalPass) {
@@ -29,7 +30,14 @@ public abstract class Medlemskap {
         //String istället för int, String tar emot siffror, int tar inte emot text.
         public static String getAntalMedlemskap () {
             return "Antal medlemmar på Gymmet: " + antalMedlemskap;
-
+        }
+        //Setter låter värdet ändras utifrån när den blir anropad.
+        public void setHarRabatt(boolean harRabatt) {
+            this.harRabatt = harRabatt;
+        }
+        //Getter som läser och skickar värdet när den blir anropad
+        public boolean getHarRabatt() {
+           return harRabatt;
         }
 
         public void trana () {

@@ -9,6 +9,7 @@ public class Bas extends Medlemskap {
         System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + getAntalMedlemskap());
     }
     public double getPris() {
-        return 199;
+        double pris = 199;
+        return pris;
     }
 }

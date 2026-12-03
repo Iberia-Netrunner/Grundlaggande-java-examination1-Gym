@@ -6,8 +6,18 @@ public class Student extends Medlemskap{
     public void visa () {
         System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + getAntalMedlemskap());
     }
-
+    @Override
+    //Metod som ger pris värde 299, sedan anropar setter
+    //Ändrar värdet på harRabatt och kör villkor.
+    //Return skickar tillbaka
     public double getPris() {
-        return 0;
+        double pris = 299;
+        setHarRabatt(true);
+        if (getHarRabatt()) {
+            pris = 299 - (299 * STUDENT_RABATT);
+        }
+        return pris;
     }
+    //Konstant som hör till klassen, används för uträkning (25%)
+    private static final double STUDENT_RABATT = 0.25;
 }
