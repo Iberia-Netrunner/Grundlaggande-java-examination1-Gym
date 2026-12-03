@@ -5,7 +5,7 @@ public class Premium extends Medlemskap{
 
     @Override
     public void visa () {
-        System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + "Antal medlemmar i Gymmet: " + getAntalMedlemskap());
+        System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " "  + getAntalMedlemskap());
     }
     public double getPris() {
         return 299.95;

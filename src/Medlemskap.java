@@ -4,6 +4,7 @@ public abstract class Medlemskap {
         private final String namn;
         private int antalPass;
         private static int antalMedlemskap = 0;
+
         //Konstruktor med parametrar som tar emot argument från värden man skriver i objekt
         public Medlemskap (String namn, int antalPass) {
             this.namn = namn;
@@ -27,7 +28,7 @@ public abstract class Medlemskap {
         //Läser av och bearbetar static variabel, använder klassens gemensamma data istället från ett objekt.
         //String istället för int, String tar emot siffror, int tar inte emot text.
         public static String getAntalMedlemskap () {
-            return "Antal medlemmar: " + antalMedlemskap;
+            return "Antal medlemmar på Gymmet: " + antalMedlemskap;
 
         }
 
