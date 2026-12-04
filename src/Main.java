@@ -1,8 +1,8 @@
 public class Main {
-    public static void main (String[] args){
-        Medlemskap b1 = new Bas("Markus Javasson",5);
-        Medlemskap p1 = new Premium ("Gym Pythonsson", 10);
-        Medlemskap s1 = new Student ("Göran Helmenryd", 15);
+    public static void main(String[] args) {
+        Medlemskap b1 = new Bas("Markus Javasson", 5);
+        Medlemskap p1 = new Premium("Gym Pythonsson", 10);
+        Medlemskap s1 = new Student("Göran Helmenryd", 15);
         System.out.println("===Welcome to PowerGym===");
         System.out.println(Medlemskap.getAntalMedlemskap());
         skrivUt(b1);
@@ -19,9 +19,10 @@ public class Main {
         System.out.println("Pris Premium: " + p1.getPris() + " kr");
         System.out.println("Pris Student: " + s1.getPris() + " kr");
     }
+
     //Metod som tar typen Medlemskap (objekten) och lagrar i m.
     //Sedan hittar java rätt version visa i objektet och kör
-    public static void skrivUt (Medlemskap m) {
+    public static void skrivUt(Medlemskap m) {
         m.visa();
     }
 
