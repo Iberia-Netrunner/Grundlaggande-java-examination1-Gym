@@ -23,7 +23,7 @@ public class Student extends Medlemskap {
 
     //Konstant som hör till klassen, används för uträkning (25%)
     private static final double STUDENT_RABATT = 0.25;
-
+    @Override
     public String formaner() {
         return "Förmån: Gruppträning & Spa";
     }

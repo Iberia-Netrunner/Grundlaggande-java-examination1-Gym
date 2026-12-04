@@ -36,7 +36,7 @@ public abstract class Medlemskap {
     // setter som tar emot argument (siffror) och kör villkor.
     public void setAntalPass(int antalPass) {
         if (antalPass <= 0) {
-            System.out.println("Ogiltigt värde: Kan inte sätta antal pass till 0");
+            System.out.println("Ogiltigt värde: Kan inte sätta antal pass till 0 eller mindre. Antal pass är: " + getAntalPass());
         } else {
             this.antalPass = antalPass;
         }

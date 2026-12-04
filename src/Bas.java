@@ -9,11 +9,13 @@ public class Bas extends Medlemskap {
         System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + formaner());
     }
     // Skriver över abstract method getPris från Medlemskap
+    @Override
     public double getPris() {
         double pris = 199;
         return pris;
     }
     // Skriver över abstract method formaner från Medlemskap
+    @Override
     public String formaner() {
         return "Förmån: Gruppträning";
     }
