@@ -6,10 +6,13 @@ public class Bas extends Medlemskap {
 
     @Override
     public void visa() {
-        System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + getAntalMedlemskap());
+        System.out.println("Medlem: " + getNamn() + " Antal pass: " + getAntalPass() + " " + formaner());
     }
     public double getPris() {
         double pris = 199;
         return pris;
+    }
+    public String formaner() {
+        return "Förmån: Gruppträning";
     }
 }

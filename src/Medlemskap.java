@@ -18,6 +18,8 @@ public abstract class Medlemskap {
         // Abstract metod som tvingar bas att ha en metod med typ double som returnerar
         public abstract double getPris ();
 
+        public abstract String formaner();
+
         public String getNamn (){
             return namn;
         }
@@ -26,8 +28,8 @@ public abstract class Medlemskap {
             return antalPass;
         }
         public void setAntalPass (int antalPass) {
-            if (antalPass < 0){
-                System.out.println("Ogiltigt värde");
+            if (antalPass <= 0){
+                System.out.println("Ogiltigt värde: Kan inte sätta antal pass till 0");
             } else {
                 this.antalPass = antalPass;
             }

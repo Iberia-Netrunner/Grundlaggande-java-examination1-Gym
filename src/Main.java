@@ -12,14 +12,12 @@ public class Main {
             b1.trana();
         }
         p1.trana();
+        s1.setAntalPass(0);
         s1.trana();
         System.out.println("===Medlemskaps priser===");
         System.out.println("Pris Bas: " + b1.getPris() + " kr");
         System.out.println("Pris Premium: " + p1.getPris() + " kr");
         System.out.println("Pris Student: " + s1.getPris() + " kr");
-
-
-
     }
     //Metod som tar typen Medlemskap (objekten) och lagrar i m.
     //Sedan hittar java rätt version visa i objektet och kör
